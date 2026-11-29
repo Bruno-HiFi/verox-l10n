@@ -412,8 +412,6 @@
         "HELP_ENABLED_HQPLAYER": "Czy włączyć HQPlayer NAA?",
         "HELP_SERVICE_NAME_HQPLAYER": "Nazwa usługi. Użyj „%h” jako odwołania do nazwy hosta. Puste pole spowoduje użycie domyślnej nazwy NAA.",
         "HELP_CONTROLLED_BY_ROON_HQPLAYER": "Wybierz tę opcję, jeśli HQPlayer jest używany jako punkt końcowy strefy Roon na tym urządzeniu. Zapobiega to zatrzymaniu HQPlayer po rozpoczęciu odtwarzania przez Roon.",
-        "HELP_ENABLED_SPINNER": "Czy włączyć {{.constants.GLOBAL_PROD_NAME}} Spinner?",
-        "HELP_MAX_SAMPLE_RATE_SPINNER": "Maksymalna częstotliwość próbkowania dla Spinner.",
         "HELP_ENABLED_CALDERA": "Aby włączyć tę usługę, najpierw połącz konto Plex powyżej.",
         "HELP_SERVICE_NAME_OAAT": "Nazwa usługi wyświetlana przez Tune. Użyj „%h” jako odwołania do nazwy hosta.",
         "HELP_VOLUME_CONTROL_OAAT": "Czy dostępna jest regulacja głośności? Po wybraniu opcji Brak muzyka dociera do przetwornika DAC bez zmian, niezależnie od położenia suwaka głośności w Tune.",

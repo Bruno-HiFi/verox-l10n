@@ -379,8 +379,6 @@
         "HELP_ENABLED_HQPLAYER": "Engedélyezi a HQPlayer NAA használatát?",
         "HELP_SERVICE_NAME_HQPLAYER": "A szolgáltatás neve. A hostname hivatkozásához használja a(z) „%h” értéket. Üres mező esetén az NAA alapértelmezett neve lesz használva.",
         "HELP_CONTROLLED_BY_ROON_HQPLAYER": "Engedélyezze, ha ezen az eszközön a HQPlayer egy Roon-zóna végpontjaként működik. Így a HQPlayer lejátszása nem áll le, amikor a Roon elindítja a lejátszást.",
-        "HELP_ENABLED_SPINNER": "Engedélyezi a {{.constants.GLOBAL_PROD_NAME}} Spinner használatát?",
-        "HELP_MAX_SAMPLE_RATE_SPINNER": "A Spinner maximális mintavételi frekvenciája.",
         "HELP_ENABLED_CALDERA": "Az engedélyezéshez előbb csatlakoztatni kell fent a Plexet.",
         "HELP_SERVICE_NAME_OAAT": "A szolgáltatás neve úgy, ahogyan a Tune megjeleníti. A hostname hivatkozásához használja a(z) „%h” értéket.",
         "HELP_VOLUME_CONTROL_OAAT": "Legyen hangerőszabályzás? A „Nincs” beállítással a zene változtatás nélkül jut el a DAC-hoz, függetlenül a Tune hangerőcsúszkájának állásától.",

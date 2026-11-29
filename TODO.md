@@ -203,6 +203,8 @@ The following (sub)keys are missing:
 |           | REMOTE          | CONTROLS_AUTO                       | missing |
 |           | REMOTE          | CONTROLS_DISPLAY                    | missing |
 |           | REMOTE          | CONTROLS_ROON                       | missing |
+|           | SERVICES        | HELP_ENABLED_SPINNER                | missing |
+|           | SERVICES        | HELP_MAX_SAMPLE_RATE_SPINNER        | missing |
 | **fr-FR** | MENU            | INTEGRATIONS                        | missing |
 |           | GENERAL         | BUTTON_OK                           | missing |
 |           | GENERAL         | BUTTON_CANCEL                       | missing |
@@ -306,6 +308,8 @@ The following (sub)keys are missing:
 |           | REMOTE          | CONTROLS_DISPLAY                    | missing |
 |           | REMOTE          | CONTROLS_ROON                       | missing |
 |           | ADVANCED        | AUTH_ERROR_TIMEOUT                  | missing |
+|           | SERVICES        | HELP_ENABLED_SPINNER                | missing |
+|           | SERVICES        | HELP_MAX_SAMPLE_RATE_SPINNER        | missing |
 | **it-IT** | MENU            | INTEGRATIONS                        | missing |
 |           | GENERAL         | OFF                                 | missing |
 |           | NETWORK         | ENABLING_INTERFACES                 | missing |
@@ -585,3 +589,5 @@ The following (sub)keys are missing:
 |           | REMOTE          | CONTROLS_AUTO                       | missing |
 |           | REMOTE          | CONTROLS_DISPLAY                    | missing |
 |           | REMOTE          | CONTROLS_ROON                       | missing |
+|           | SERVICES        | HELP_ENABLED_SPINNER                | missing |
+|           | SERVICES        | HELP_MAX_SAMPLE_RATE_SPINNER        | missing |
