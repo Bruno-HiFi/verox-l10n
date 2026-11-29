@@ -132,8 +132,11 @@
         "TYPE": "Remote Control Type",
         "ROON_ZONE": "Roon Control Zone",
         "HELP_ROON_ZONE": "Which Roon Zone should the remote control. Make sure you type it *exactly* as known in Roon.",
-        "FOLLOW_ZONE": "Follow Display Zone",
-        "HELP_FOLLOW_ZONE": "Select to 'follow' the zone selected on the display.",
+        "CONTROLS": "The remote controls",
+        "HELP_CONTROLS": "What the remote control controls. Automatic is whatever plays on this device (Roon, Spotify Connect, Spinner). What the screen shows follows the touch screen. Or pick a Roon zone, also one on another device.",
+        "CONTROLS_AUTO": "Automatic",
+        "CONTROLS_DISPLAY": "What the screen shows",
+        "CONTROLS_ROON": "A Roon zone",
         "EXTENSION_HINT": "In Roon, enable the {{.constants.GLOBAL_PROD_NAME}} Remote Control extension for this device under Settings → Extensions."
     },
     "ADVANCED": {

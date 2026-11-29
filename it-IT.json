@@ -96,9 +96,7 @@
         "INTRO_TEXT": "Questa sezione contiene le impostazioni per un telecomando. Il tipo viene rilevato automaticamente.",
         "TYPE": "Tipo di telecomando",
         "ROON_ZONE": "Zona Roon controllata",
-        "HELP_ROON_ZONE": "Quale zona Roon deve controllare il telecomando. Assicurati di digitarla *esattamente* come appare in Roon.",
-        "FOLLOW_ZONE": "Segui zona dello schermo",
-        "HELP_FOLLOW_ZONE": "Seleziona per 'seguire' la zona selezionata sullo schermo."
+        "HELP_ROON_ZONE": "Quale zona Roon deve controllare il telecomando. Assicurati di digitarla *esattamente* come appare in Roon."
     },
     "ADVANCED": {
         "INTRO_TEXT": "Questa sezione contiene le impostazioni avanzate. Modificale solo se sai esattamente cosa stai facendo!",

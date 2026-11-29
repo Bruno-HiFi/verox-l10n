@@ -128,8 +128,6 @@
         "TYPE": "Model Pilota",
         "ROON_ZONE": "Strefa Roon",
         "HELP_ROON_ZONE": "Wybierz strefę Roon, którą chcesz sterować za pomocą pilota. Wpisz jej nazwę dokładnie tak, jak w ustawieniach Roon.",
-        "FOLLOW_ZONE": "Strefa Wyświetlacza",
-        "HELP_FOLLOW_ZONE": "Wybierz tę opcję, aby ustawić taką samą strefę jak w wyświetlaczu.",
         "EXTENSION_HINT": "W Roon włącz rozszerzenie {{.constants.GLOBAL_PROD_NAME}} Remote Control dla tego urządzenia w sekcji Ustawienia → Rozszerzenia."
     },
     "ADVANCED": {

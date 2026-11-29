@@ -93,9 +93,7 @@
     "INTRO_TEXT": "Dieser Abschnitt enthält die Einstellungen für eine Fernbedienung. Der Typ wird automatisch erkannt.",
     "TYPE": "Fernbedienungstyp",
     "ROON_ZONE": "Roon-Steuerungszone",
-    "HELP_ROON_ZONE": "Welche Roon-Zone soll die Fernbedienung steuern. Stellen Sie sicher, dass Sie sie *genau* so eingeben, wie sie in Roon bekannt ist.",
-    "FOLLOW_ZONE": "Display-Zone Folgen",
-    "HELP_FOLLOW_ZONE": "Wählen Sie diese Option, um der auf dem Display ausgewählten Zone zu 'folgen'."
+    "HELP_ROON_ZONE": "Welche Roon-Zone soll die Fernbedienung steuern. Stellen Sie sicher, dass Sie sie *genau* so eingeben, wie sie in Roon bekannt ist."
   },
   "ADVANCED": {
     "INTRO_TEXT": "Dieser Abschnitt enthält erweiterte Einstellungen. Ändern Sie diese nur, wenn Sie genau wissen, was Sie tun!",

@@ -90,9 +90,7 @@
         "INTRO_TEXT": "Dit gedeelte bevat de instellingen voor een afstandsbediening. Het type wordt automatisch gedetecteerd.",
         "TYPE": "Type Afstandsbediening",
         "ROON_ZONE": "Roon Control Zone",
-        "HELP_ROON_ZONE": "Welke Roon Zone moet de afstandsbediening volgen. Zorg ervoor dat u deze *precies* zo invoert als deze in Roon bekend is.",
-        "FOLLOW_ZONE": "Volg Display Zone",
-        "HELP_FOLLOW_ZONE": "Selecteer deze optie om de op het display geselecteerde zone te ‘volgen’."
+        "HELP_ROON_ZONE": "Welke Roon Zone moet de afstandsbediening volgen. Zorg ervoor dat u deze *precies* zo invoert als deze in Roon bekend is."
     },
     "ADVANCED": {
         "INTRO_TEXT": "Dit gedeelte bevat geavanceerde instellingen. Wijzig deze alleen als u precies weet wat u doet!",

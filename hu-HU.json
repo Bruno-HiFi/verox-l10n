@@ -128,8 +128,6 @@
         "TYPE": "Távirányító típusa",
         "ROON_ZONE": "Vezérelt Roon-zóna",
         "HELP_ROON_ZONE": "Adja meg, melyik Roon-zónát vezérelje a távirányító. A nevet *pontosan* úgy adja meg, ahogyan a Roonban szerepel.",
-        "FOLLOW_ZONE": "Kijelző zónájának követése",
-        "HELP_FOLLOW_ZONE": "A távirányító kövesse a kijelzőn kiválasztott zónát.",
         "EXTENSION_HINT": "A Roon Settings → Extensions menüjében engedélyezze ehhez az eszközhöz a {{.constants.GLOBAL_PROD_NAME}} Remote Control bővítményt."
     },
     "ADVANCED": {

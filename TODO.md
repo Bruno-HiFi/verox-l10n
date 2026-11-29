@@ -46,6 +46,11 @@ The following (sub)keys are missing:
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | DISPLAY         | SOURCE_AUTO                         | missing |
 |           | DISPLAY         | SOURCE_ROON                         | missing |
+|           | REMOTE          | CONTROLS                            | missing |
+|           | REMOTE          | HELP_CONTROLS                       | missing |
+|           | REMOTE          | CONTROLS_AUTO                       | missing |
+|           | REMOTE          | CONTROLS_DISPLAY                    | missing |
+|           | REMOTE          | CONTROLS_ROON                       | missing |
 |           | REMOTE          | EXTENSION_HINT                      | missing |
 |           | ADVANCED        | WEB_PASSWORD_PLACEHOLDER            | missing |
 |           | ADVANCED        | WEB_AUTH_INFO                       | missing |
@@ -134,6 +139,11 @@ The following (sub)keys are missing:
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | DISPLAY         | SOURCE_AUTO                         | missing |
 |           | DISPLAY         | SOURCE_ROON                         | missing |
+|           | REMOTE          | CONTROLS                            | missing |
+|           | REMOTE          | HELP_CONTROLS                       | missing |
+|           | REMOTE          | CONTROLS_AUTO                       | missing |
+|           | REMOTE          | CONTROLS_DISPLAY                    | missing |
+|           | REMOTE          | CONTROLS_ROON                       | missing |
 |           | REMOTE          | EXTENSION_HINT                      | missing |
 |           | ADVANCED        | WEB_PASSWORD_PLACEHOLDER            | missing |
 |           | ADVANCED        | WEB_AUTH_INFO                       | missing |
@@ -188,6 +198,11 @@ The following (sub)keys are missing:
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | DISPLAY         | SOURCE_AUTO                         | missing |
 |           | DISPLAY         | SOURCE_ROON                         | missing |
+|           | REMOTE          | CONTROLS                            | missing |
+|           | REMOTE          | HELP_CONTROLS                       | missing |
+|           | REMOTE          | CONTROLS_AUTO                       | missing |
+|           | REMOTE          | CONTROLS_DISPLAY                    | missing |
+|           | REMOTE          | CONTROLS_ROON                       | missing |
 | **fr-FR** | MENU            | INTEGRATIONS                        | missing |
 |           | GENERAL         | BUTTON_OK                           | missing |
 |           | GENERAL         | BUTTON_CANCEL                       | missing |
@@ -226,6 +241,11 @@ The following (sub)keys are missing:
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | DISPLAY         | SOURCE_AUTO                         | missing |
 |           | DISPLAY         | SOURCE_ROON                         | missing |
+|           | REMOTE          | CONTROLS                            | missing |
+|           | REMOTE          | HELP_CONTROLS                       | missing |
+|           | REMOTE          | CONTROLS_AUTO                       | missing |
+|           | REMOTE          | CONTROLS_DISPLAY                    | missing |
+|           | REMOTE          | CONTROLS_ROON                       | missing |
 |           | REMOTE          | EXTENSION_HINT                      | missing |
 |           | ADVANCED        | WEB_PASSWORD_PLACEHOLDER            | missing |
 |           | ADVANCED        | WEB_AUTH_INFO                       | missing |
@@ -280,6 +300,11 @@ The following (sub)keys are missing:
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | DISPLAY         | SOURCE_AUTO                         | missing |
 |           | DISPLAY         | SOURCE_ROON                         | missing |
+|           | REMOTE          | CONTROLS                            | missing |
+|           | REMOTE          | HELP_CONTROLS                       | missing |
+|           | REMOTE          | CONTROLS_AUTO                       | missing |
+|           | REMOTE          | CONTROLS_DISPLAY                    | missing |
+|           | REMOTE          | CONTROLS_ROON                       | missing |
 |           | ADVANCED        | AUTH_ERROR_TIMEOUT                  | missing |
 | **it-IT** | MENU            | INTEGRATIONS                        | missing |
 |           | GENERAL         | OFF                                 | missing |
@@ -316,6 +341,11 @@ The following (sub)keys are missing:
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | DISPLAY         | SOURCE_AUTO                         | missing |
 |           | DISPLAY         | SOURCE_ROON                         | missing |
+|           | REMOTE          | CONTROLS                            | missing |
+|           | REMOTE          | HELP_CONTROLS                       | missing |
+|           | REMOTE          | CONTROLS_AUTO                       | missing |
+|           | REMOTE          | CONTROLS_DISPLAY                    | missing |
+|           | REMOTE          | CONTROLS_ROON                       | missing |
 |           | REMOTE          | EXTENSION_HINT                      | missing |
 |           | ADVANCED        | WEB_PASSWORD_PLACEHOLDER            | missing |
 |           | ADVANCED        | WEB_AUTH_INFO                       | missing |
@@ -494,6 +524,11 @@ The following (sub)keys are missing:
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | DISPLAY         | SOURCE_AUTO                         | missing |
 |           | DISPLAY         | SOURCE_ROON                         | missing |
+|           | REMOTE          | CONTROLS                            | missing |
+|           | REMOTE          | HELP_CONTROLS                       | missing |
+|           | REMOTE          | CONTROLS_AUTO                       | missing |
+|           | REMOTE          | CONTROLS_DISPLAY                    | missing |
+|           | REMOTE          | CONTROLS_ROON                       | missing |
 |           | REMOTE          | EXTENSION_HINT                      | missing |
 |           | ADVANCED        | WEB_PASSWORD_PLACEHOLDER            | missing |
 |           | ADVANCED        | WEB_AUTH_INFO                       | missing |
@@ -545,3 +580,8 @@ The following (sub)keys are missing:
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | DISPLAY         | SOURCE_AUTO                         | missing |
 |           | DISPLAY         | SOURCE_ROON                         | missing |
+|           | REMOTE          | CONTROLS                            | missing |
+|           | REMOTE          | HELP_CONTROLS                       | missing |
+|           | REMOTE          | CONTROLS_AUTO                       | missing |
+|           | REMOTE          | CONTROLS_DISPLAY                    | missing |
+|           | REMOTE          | CONTROLS_ROON                       | missing |

@@ -128,8 +128,6 @@
         "TYPE": "Remote Control Type",
         "ROON_ZONE": "Roon Control Zone",
         "HELP_ROON_ZONE": "Which Roon Zone should the remote control. Make sure you type it *exactly* as known in Roon.",
-        "FOLLOW_ZONE": "Follow Display Zone",
-        "HELP_FOLLOW_ZONE": "Select to 'follow' the zone selected on the display.",
         "EXTENSION_HINT": "In Roon, enable the {{.constants.GLOBAL_PROD_NAME}} Remote Control extension for this device under Settings → Extensions."
     },
     "ADVANCED": {
