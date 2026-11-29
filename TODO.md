@@ -13,6 +13,8 @@ The following (sub)keys are missing:
 |           | GENERAL         | BUTTON_CANCEL                       | missing |
 |           | GENERAL         | BUTTON_HOME                         | missing |
 |           | GENERAL         | OFF                                 | missing |
+|           | GENERAL         | SHOW_PASSWORD                       | missing |
+|           | GENERAL         | HIDE_PASSWORD                       | missing |
 |           | NETWORK         | ENABLING_INTERFACES                 | missing |
 |           | NETWORK         | DISABLING_INTERFACES                | missing |
 |           | NETWORK         | SCANNING                            | missing |
@@ -106,6 +108,8 @@ The following (sub)keys are missing:
 |           | GENERAL         | BUTTON_CANCEL                       | missing |
 |           | GENERAL         | BUTTON_HOME                         | missing |
 |           | GENERAL         | OFF                                 | missing |
+|           | GENERAL         | SHOW_PASSWORD                       | missing |
+|           | GENERAL         | HIDE_PASSWORD                       | missing |
 |           | NETWORK         | ENABLING_INTERFACES                 | missing |
 |           | NETWORK         | DISABLING_INTERFACES                | missing |
 |           | NETWORK         | SCANNING                            | missing |
@@ -194,7 +198,9 @@ The following (sub)keys are missing:
 |           | LOGOUT          | (whole section)                     | missing |
 |           | SERVICES        | (whole section)                     | missing |
 |           | INTEGRATIONS    | (whole section)                     | missing |
-| **en-GB** | DISPLAY         | SOURCE                              | missing |
+| **en-GB** | GENERAL         | SHOW_PASSWORD                       | missing |
+|           | GENERAL         | HIDE_PASSWORD                       | missing |
+|           | DISPLAY         | SOURCE                              | missing |
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | DISPLAY         | SOURCE_AUTO                         | missing |
 |           | DISPLAY         | SOURCE_ROON                         | missing |
@@ -210,6 +216,8 @@ The following (sub)keys are missing:
 |           | GENERAL         | BUTTON_CANCEL                       | missing |
 |           | GENERAL         | BUTTON_HOME                         | missing |
 |           | GENERAL         | OFF                                 | missing |
+|           | GENERAL         | SHOW_PASSWORD                       | missing |
+|           | GENERAL         | HIDE_PASSWORD                       | missing |
 |           | NETWORK         | ENABLING_INTERFACES                 | missing |
 |           | NETWORK         | DISABLING_INTERFACES                | missing |
 |           | NETWORK         | SCANNING                            | missing |
@@ -298,7 +306,9 @@ The following (sub)keys are missing:
 |           | LOGOUT          | (whole section)                     | missing |
 |           | SERVICES        | (whole section)                     | missing |
 |           | INTEGRATIONS    | (whole section)                     | missing |
-| **hu-HU** | DISPLAY         | SOURCE                              | missing |
+| **hu-HU** | GENERAL         | SHOW_PASSWORD                       | missing |
+|           | GENERAL         | HIDE_PASSWORD                       | missing |
+|           | DISPLAY         | SOURCE                              | missing |
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | DISPLAY         | SOURCE_AUTO                         | missing |
 |           | DISPLAY         | SOURCE_ROON                         | missing |
@@ -312,6 +322,8 @@ The following (sub)keys are missing:
 |           | SERVICES        | HELP_MAX_SAMPLE_RATE_SPINNER        | missing |
 | **it-IT** | MENU            | INTEGRATIONS                        | missing |
 |           | GENERAL         | OFF                                 | missing |
+|           | GENERAL         | SHOW_PASSWORD                       | missing |
+|           | GENERAL         | HIDE_PASSWORD                       | missing |
 |           | NETWORK         | ENABLING_INTERFACES                 | missing |
 |           | NETWORK         | DISABLING_INTERFACES                | missing |
 |           | NETWORK         | SCANNING                            | missing |
@@ -493,6 +505,8 @@ The following (sub)keys are missing:
 |           | GENERAL         | BUTTON_CANCEL                       | missing |
 |           | GENERAL         | BUTTON_HOME                         | missing |
 |           | GENERAL         | OFF                                 | missing |
+|           | GENERAL         | SHOW_PASSWORD                       | missing |
+|           | GENERAL         | HIDE_PASSWORD                       | missing |
 |           | AUDIO           | HDMI                                | missing |
 |           | AUDIO           | HELP_HDMI                           | missing |
 |           | NETWORK         | ENABLING_INTERFACES                 | missing |
@@ -580,7 +594,9 @@ The following (sub)keys are missing:
 |           | LOGOUT          | (whole section)                     | missing |
 |           | SERVICES        | (whole section)                     | missing |
 |           | INTEGRATIONS    | (whole section)                     | missing |
-| **pl-PL** | DISPLAY         | SOURCE                              | missing |
+| **pl-PL** | GENERAL         | SHOW_PASSWORD                       | missing |
+|           | GENERAL         | HIDE_PASSWORD                       | missing |
+|           | DISPLAY         | SOURCE                              | missing |
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | DISPLAY         | SOURCE_AUTO                         | missing |
 |           | DISPLAY         | SOURCE_ROON                         | missing |

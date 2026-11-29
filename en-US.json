@@ -22,7 +22,9 @@
         "BUTTON_OK": "OK",
         "BUTTON_CANCEL": "Cancel",
         "BUTTON_HOME": "Home",
-        "OFF": "Off"
+        "OFF": "Off",
+        "SHOW_PASSWORD": "Show",
+        "HIDE_PASSWORD": "Hide"
     },
     "SYSTEM": {
         "INTRO_TEXT": "This section contains the basic settings for {{.constants.GLOBAL_PROD_NAME}} that are required for it to function as an endpoint.",
