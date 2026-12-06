@@ -22,7 +22,9 @@
         "BUTTON_OK": "OK",
         "BUTTON_CANCEL": "Anuluj",
         "BUTTON_HOME": "Strona główna",
-        "OFF": "Wyłącz"
+        "OFF": "Wyłącz",
+        "SHOW_PASSWORD": "Pokaż",
+        "HIDE_PASSWORD": "Ukryj"
     },
     "SYSTEM": {
         "INTRO_TEXT": "Sekcja zawiera podstawowe ustawienia {{.constants.GLOBAL_PROD_NAME}}, które są wymagane do poprawnego działania urządzenia.",
@@ -106,6 +108,10 @@
         "ORIENTATION_FLIPPED": "Odwrócona", 
         "ROON_DEFAULT_ZONE": "Domyślna Strefa Roon",
         "HELP_ROON_DEFAULT_ZONE": "Wybierz strefę Roon, którą wyświetlacz ma pokazywać domyślnie. Wpisz jej nazwę dokładnie tak, jak w ustawieniach Roon. Strefę możesz również zmienić bezpośrednio na ekranie.",      
+        "SOURCE": "Źródło wyświetlane na ekranie",
+        "HELP_SOURCE": "To, co pokazuje ekran dotykowy. Opcja „Automatycznie” wyświetla to, co jest odtwarzane na tym urządzeniu. Możesz też wybrać strefę Roon (również na innym urządzeniu), Spotify Connect, Spotify Soloist lub Sendspin. Źródło możesz zmienić także na ekranie — do następnego ponownego uruchomienia.",
+        "SOURCE_AUTO": "Automatycznie",
+        "SOURCE_ROON": "Strefa Roon",
         "SCROLL_TITLES": "Przewiń Długie Tytuły",
         "HELP_SCROLL_TITLES": "Włącz przewijanie długich tytułów utworów.",
         "HIDE_OPTIONS": "Ukryj Przycisk Opcji",
@@ -128,7 +134,12 @@
         "TYPE": "Model Pilota",
         "ROON_ZONE": "Strefa Roon",
         "HELP_ROON_ZONE": "Wybierz strefę Roon, którą chcesz sterować za pomocą pilota. Wpisz jej nazwę dokładnie tak, jak w ustawieniach Roon.",
-        "EXTENSION_HINT": "W Roon włącz rozszerzenie {{.constants.GLOBAL_PROD_NAME}} Remote Control dla tego urządzenia w sekcji Ustawienia → Rozszerzenia."
+        "EXTENSION_HINT": "W Roon włącz rozszerzenie {{.constants.GLOBAL_PROD_NAME}} Remote Control dla tego urządzenia w sekcji Ustawienia → Rozszerzenia.",
+        "CONTROLS": "Pilot Steruje",
+        "HELP_CONTROLS": "Wybierz, czym ma sterować pilot. Opcja „Automatycznie” podąża za odtwarzaniem na tym urządzeniu (Roon, Spotify Connect lub Sendspin). Możesz też sterować źródłem wybranym na ekranie dotykowym albo wskazaną strefą Roon — również na innym urządzeniu.",
+        "CONTROLS_AUTO": "Automatycznie",
+        "CONTROLS_DISPLAY": "Tym, co pokazuje ekran",
+        "CONTROLS_ROON": "Strefą Roon"
     },
     "ADVANCED": {
         "INTRO_TEXT": "Sekcja zawiera ustawienia zaawansowane. Zmieniaj je tylko wtedy, gdy dokładnie wiesz, co robisz!",
@@ -412,6 +423,8 @@
         "HELP_ENABLED_HQPLAYER": "Czy włączyć HQPlayer NAA?",
         "HELP_SERVICE_NAME_HQPLAYER": "Nazwa usługi. Użyj „%h” jako odwołania do nazwy hosta. Puste pole spowoduje użycie domyślnej nazwy NAA.",
         "HELP_CONTROLLED_BY_ROON_HQPLAYER": "Wybierz tę opcję, jeśli HQPlayer jest używany jako punkt końcowy strefy Roon na tym urządzeniu. Zapobiega to zatrzymaniu HQPlayer po rozpoczęciu odtwarzania przez Roon.",
+        "HELP_ENABLED_SPINNER": "Czy włączyć Sendspin?",
+        "HELP_MAX_SAMPLE_RATE_SPINNER": "Maksymalna częstotliwość próbkowania dla Sendspin.",
         "HELP_ENABLED_CALDERA": "Aby włączyć tę usługę, najpierw połącz konto Plex powyżej.",
         "HELP_SERVICE_NAME_OAAT": "Nazwa usługi wyświetlana przez Tune. Użyj „%h” jako odwołania do nazwy hosta.",
         "HELP_VOLUME_CONTROL_OAAT": "Czy dostępna jest regulacja głośności? Po wybraniu opcji Brak muzyka dociera do przetwornika DAC bez zmian, niezależnie od położenia suwaka głośności w Tune.",
