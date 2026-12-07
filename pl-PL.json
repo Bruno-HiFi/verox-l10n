@@ -139,7 +139,8 @@
         "HELP_CONTROLS": "Wybierz, czym ma sterować pilot. Opcja „Automatycznie” podąża za odtwarzaniem na tym urządzeniu (Roon, Spotify Connect lub Sendspin). Możesz też sterować źródłem wybranym na ekranie dotykowym albo wskazaną strefą Roon — również na innym urządzeniu.",
         "CONTROLS_AUTO": "Automatycznie",
         "CONTROLS_DISPLAY": "Tym, co pokazuje ekran",
-        "CONTROLS_ROON": "Strefą Roon"
+        "CONTROLS_ROON": "Strefą Roon",
+        "NO_SOURCE_CONTROL": "Roon nie jest jeszcze połączony z tym urządzeniem. Dlatego w trybie „Automatycznie” pilot i ekran nie będą podążać za odtwarzaniem w Roon. Aby je połączyć, otwórz w Roon Ustawienia → Audio, wybierz strefę używaną przez to urządzenie i przejdź do jej konfiguracji. W sekcji „External source controls” wybierz „Add external source control”, a następnie wskaż to urządzenie:"
     },
     "ADVANCED": {
         "INTRO_TEXT": "Sekcja zawiera ustawienia zaawansowane. Zmieniaj je tylko wtedy, gdy dokładnie wiesz, co robisz!",
