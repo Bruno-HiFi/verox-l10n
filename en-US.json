@@ -139,7 +139,8 @@
         "CONTROLS_AUTO": "Automatic",
         "CONTROLS_DISPLAY": "What the screen shows",
         "CONTROLS_ROON": "A Roon zone",
-        "EXTENSION_HINT": "In Roon, enable the {{.constants.GLOBAL_PROD_NAME}} Remote Control extension for this device under Settings → Extensions."
+        "EXTENSION_HINT": "In Roon, enable the {{.constants.GLOBAL_PROD_NAME}} Remote Control extension for this device under Settings → Extensions.",
+        "NO_SOURCE_CONTROL": "Roon isn't linked to this device yet, so on Automatic the remote and the screen don't follow Roon. In Roon, open Settings → Audio, go to the zone this device plays in and open Device setup. Under External source controls, choose Add external source control and pick this one:"
     },
     "ADVANCED": {
         "INTRO_TEXT": "This section contains advanced settings. Only change them if you know exactly what you're doing!",
