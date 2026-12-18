@@ -135,7 +135,8 @@
         "CONTROLS": "Pilot Steruje",
         "CONTROLS_AUTO": "Automatycznie",
         "CONTROLS_DISPLAY": "Tym, co pokazuje ekran",
-        "CONTROLS_ROON": "Strefa Roon"
+        "CONTROLS_ROON": "Strefa Roon",
+        "NO_SOURCE_CONTROL": "Roon nie jest jeszcze połączony z tym urządzeniem. Dlatego w trybie „Automatycznie” pilot i ekran nie będą podążać za odtwarzaniem w Roon. Aby je połączyć, otwórz w Roon Ustawienia → Audio, wybierz strefę używaną przez to urządzenie i przejdź do jej konfiguracji. W sekcji „External source controls” wybierz „Add external source control”, a następnie wskaż to urządzenie:"
     },
     "ADVANCED": {
         "INTRO_TEXT": "Sekcja zawiera ustawienia zaawansowane. Zmieniaj je tylko wtedy, gdy dokładnie wiesz, co robisz!",
