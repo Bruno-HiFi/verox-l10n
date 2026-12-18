@@ -153,7 +153,7 @@
         "REBOOT_TIME": "Godzina Ponownego Uruchomienia",
         "HELP_REBOOT_TIME": "O której godzinie {{.constants.GLOBAL_PROD_NAME}} ma uruchomić się ponownie?",
         "REBOOT_WEEKDAY": "Dzień restartu",
-        "HELP_REBOOT_WEEKDAY": "Dzień tygodnia, w którym urządzenie {{.constants.GLOBAL_PROD_NAME}} ma się uruchamiać ponownie. W trybie „Co dwa tygodnie” urządzenie uruchomi się ponownie w wybranym dniu co drugi tydzień.",
+        "HELP_REBOOT_WEEKDAY": "Dzień tygodnia, w którym urządzenie {{.constants.GLOBAL_PROD_NAME}} ma się uruchamiać ponownie. W trybie „Co dwa tygodnie” urządzenie uruchomi się ponownie w wybranym dniu, co drugi tydzień.",
         "REBOOT_MONTHDAY": "Dzień restartu",
         "HELP_REBOOT_MONTHDAY": "Dzień miesiąca, w którym urządzenie {{.constants.GLOBAL_PROD_NAME}} ma się uruchamiać ponownie.",
         "MONTHDAY_LAST": "Ostatni dzień miesiąca",
