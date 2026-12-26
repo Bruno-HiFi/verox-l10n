@@ -101,15 +101,12 @@
         "NOT_SET": "Nie ustawiono"
     },
     "DISPLAY": {
-        "INTRO_TEXT": "Sekcja zawiera ustawienia dotykowego wyświetlacza Raspberry Pi.",
         "ORIENTATION": "Orientacja",
         "HELP_ORIENTATION": "Jeśli ekran dotykowy jest odwrócony do góry nogami, obróć go za pomocą tej funkcji.",
         "ORIENTATION_NORMAL": "Normalna",
         "ORIENTATION_FLIPPED": "Odwrócona", 
         "ROON_DEFAULT_ZONE": "Domyślna Strefa Roon",
-        "HELP_ROON_DEFAULT_ZONE": "Wybierz strefę Roon, którą wyświetlacz ma pokazywać domyślnie. Wpisz jej nazwę dokładnie tak, jak w ustawieniach Roon. Strefę możesz również zmienić bezpośrednio na ekranie.",      
         "SOURCE": "Źródło wyświetlane na ekranie",
-        "HELP_SOURCE": "To, co pokazuje ekran dotykowy. Opcja „Automatycznie” wyświetla to, co jest odtwarzane na tym urządzeniu. Możesz też wybrać strefę Roon (również na innym urządzeniu), Spotify Connect, Spotify Soloist lub Sendspin. Źródło możesz zmienić także na ekranie — do następnego ponownego uruchomienia.",
         "SOURCE_AUTO": "Automatycznie",
         "SOURCE_ROON": "Strefa Roon",
         "SCROLL_TITLES": "Przewiń Długie Tytuły",
@@ -136,7 +133,6 @@
         "HELP_ROON_ZONE": "Wybierz strefę Roon, którą chcesz sterować za pomocą pilota. Wpisz jej nazwę dokładnie tak, jak w ustawieniach Roon.",
         "EXTENSION_HINT": "W Roon włącz rozszerzenie {{.constants.GLOBAL_PROD_NAME}} Remote Control dla tego urządzenia w sekcji Ustawienia → Rozszerzenia.",
         "CONTROLS": "Pilot Steruje",
-        "HELP_CONTROLS": "Wybierz, czym ma sterować pilot. Opcja „Automatycznie” podąża za odtwarzaniem na tym urządzeniu (Roon, Spotify Connect lub Sendspin). Możesz też sterować źródłem wybranym na ekranie dotykowym albo wskazaną strefą Roon — również na innym urządzeniu.",
         "CONTROLS_AUTO": "Automatycznie",
         "CONTROLS_DISPLAY": "Tym, co pokazuje ekran",
         "CONTROLS_ROON": "Strefą Roon"
@@ -165,8 +161,6 @@
         "WOL_MACADDR_PLACEHOLDER": "Podaj prawidłowy adres MAC, np. dc:a6:32:ae:8e:7f",
         "ALARM_CLOCK": "Budzik",
         "HELP_ALARM_CLOCK": "Rozszerzenie TheAppgineer's Alarm Clock Extension umożliwia ustawienie alarmu dla danej strefy Roon.",
-        "TOUCHSCREEN_TYPE": "Rodzaj Ekranu Dotykowego",
-        "HELP_TOUCHSCREEN_TYPE": "Jaki typ ekranu dotykowego jest podłączony?",
         "BUTTON_SHUTDOWN": "Wyłącz",
         "BUTTON_REBOOT": "Zrestartuj",
         "BUTTON_ROONBRIDGE": "Zainstaluj ponownie Roon Bridge",

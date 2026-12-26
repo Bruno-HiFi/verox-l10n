@@ -62,13 +62,11 @@
         "HELP_WIRELESS_PASSWORD": "Het wachtwoord (WPA-PSK wachtwoordzin) voor het draadloze netwerk waarmee u verbinding wilt maken."
     },
     "DISPLAY": {
-        "INTRO_TEXT": "Dit gedeelte bevat de instellingen voor het Raspberry Pi-touchscreen.",
         "ORIENTATION": "Oriëntatie",
         "HELP_ORIENTATION": "Als het touchscreen ondersteboven staat, draai het dan met deze optie.",
         "ORIENTATION_NORMAL": "Normaal",
         "ORIENTATION_FLIPPED": "Ondersteboven",
         "ROON_DEFAULT_ZONE": "Standaard Roon Zone",
-        "HELP_ROON_DEFAULT_ZONE": "Welke Roon Zone moet standaard op het scherm worden weergegeven. Zorg ervoor dat u deze *precies* zo typt als in Roon. U kunt de zone ook rechtstreeks vanaf het scherm wijzigen.",
         "SCROLL_TITLES": "Scroll lange titels",
         "HELP_SCROLL_TITLES": "Selecteer deze optie om scrollen voor lange titels in te schakelen.",
         "HIDE_OPTIONS": "Optieknoppen Verbergen",
@@ -115,8 +113,6 @@
         "WOL_MACADDR_PLACEHOLDER": "Geef een geldig MAC-adres op, bijvoorbeeld dc:a6:32:ae:8e:7f",
         "ALARM_CLOCK": "Wekker",
         "HELP_ALARM_CLOCK": "Met de Alarm Clock Extension van TheAppgineer kunt u een alarm instellen voor een Roon-zone.",
-        "TOUCHSCREEN_TYPE": "Touchscreen Type",
-        "HELP_TOUCHSCREEN_TYPE": "Welk type touchscreen is aangesloten.",
         "BUTTON_SHUTDOWN": "Afsluiten",
         "BUTTON_REBOOT": "Opnieuw Opstarten",
         "BUTTON_ROONBRIDGE": "Roon Bridge Opnieuw Installeren",

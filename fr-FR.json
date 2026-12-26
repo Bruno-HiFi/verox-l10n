@@ -65,13 +65,11 @@
         "HELP_WIRELESS_PASSWORD": "Le mot de passe (WPA-PSK) du réseau wifi à rejoindre."
     },
     "DISPLAY": {
-        "INTRO_TEXT": "Cette section contient les réglages pour le Raspberry Pi Touchscreen (écran tactile).",
         "ORIENTATION": "Orientation",
         "HELP_ORIENTATION": "Utiliser cette option pour corriger l'orientation de l'écran s'il est à l'envers.",
         "ORIENTATION_NORMAL": "Normal",
         "ORIENTATION_FLIPPED": "Retourné",
         "ROON_DEFAULT_ZONE": "Zone Roon par défaut",
-        "HELP_ROON_DEFAULT_ZONE": "La zone Roon à afficher à l'écran par défaut. Attention à la saisir *exactement* comme dans Roon. Vous pourrez dans tous les cas changer de zone directement depuis l'écran.",
         "SCROLL_TITLES": "Faire défiler les titres longs",
         "HELP_SCROLL_TITLES": "Sélectionner pour faire défiler les titres trop longs.",
         "HIDE_OPTIONS": "Masquer les boutons Options",
@@ -118,8 +116,6 @@
         "WOL_MACADDR_PLACEHOLDER": "Fournissez une adresse MAC valide, par exemple comme dc:a6:32:ae:8e:7f",
         "ALARM_CLOCK": "Alarme ",
         "HELP_ALARM_CLOCK": "L'extension réveil/alarme TheAppgineer's Alarm Clock Extension permet de configurer une alarme de réveil sur une zone Roon.",
-        "TOUCHSCREEN_TYPE": "Type de Touchscreen ",
-        "HELP_TOUCHSCREEN_TYPE": "Type de d'écran tactile connecté (si un écran est connecté).",
         "BUTTON_SHUTDOWN": "Éteindre",
         "BUTTON_REBOOT": "Redémarrer",
         "BUTTON_ROONBRIDGE": "Réinstaller Roon Bridge",

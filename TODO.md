@@ -44,6 +44,8 @@ The following (sub)keys are missing:
 |           | NETWORK         | HELP_SECURITY                       | missing |
 |           | NETWORK         | HELP_SCAN                           | missing |
 |           | NETWORK         | NOT_SET                             | missing |
+|           | DISPLAY         | INTRO_TEXT                          | missing |
+|           | DISPLAY         | HELP_ROON_DEFAULT_ZONE              | missing |
 |           | DISPLAY         | SOURCE                              | missing |
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | DISPLAY         | SOURCE_AUTO                         | missing |
@@ -68,6 +70,8 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEEKDAY_Sat                         | missing |
 |           | ADVANCED        | WEEKDAY_Sun                         | missing |
 |           | ADVANCED        | WEB_PASSWORD_PLACEHOLDER            | missing |
+|           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
+|           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |
 |           | ADVANCED        | WEB_AUTH_INFO                       | missing |
 |           | ADVANCED        | FEEDBACK_TITLE                      | missing |
 |           | ADVANCED        | FEEDBACK_SENDING                    | missing |
@@ -152,6 +156,8 @@ The following (sub)keys are missing:
 |           | NETWORK         | HELP_SECURITY                       | missing |
 |           | NETWORK         | HELP_SCAN                           | missing |
 |           | NETWORK         | NOT_SET                             | missing |
+|           | DISPLAY         | INTRO_TEXT                          | missing |
+|           | DISPLAY         | HELP_ROON_DEFAULT_ZONE              | missing |
 |           | DISPLAY         | SOURCE                              | missing |
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | DISPLAY         | SOURCE_AUTO                         | missing |
@@ -176,6 +182,8 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEEKDAY_Sat                         | missing |
 |           | ADVANCED        | WEEKDAY_Sun                         | missing |
 |           | ADVANCED        | WEB_PASSWORD_PLACEHOLDER            | missing |
+|           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
+|           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |
 |           | ADVANCED        | WEB_AUTH_INFO                       | missing |
 |           | ADVANCED        | FEEDBACK_TITLE                      | missing |
 |           | ADVANCED        | FEEDBACK_SENDING                    | missing |
@@ -226,6 +234,8 @@ The following (sub)keys are missing:
 |           | INTEGRATIONS    | (whole section)                     | missing |
 | **en-GB** | GENERAL         | SHOW_PASSWORD                       | missing |
 |           | GENERAL         | HIDE_PASSWORD                       | missing |
+|           | DISPLAY         | INTRO_TEXT                          | missing |
+|           | DISPLAY         | HELP_ROON_DEFAULT_ZONE              | missing |
 |           | DISPLAY         | SOURCE                              | missing |
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | DISPLAY         | SOURCE_AUTO                         | missing |
@@ -248,6 +258,8 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEEKDAY_Fri                         | missing |
 |           | ADVANCED        | WEEKDAY_Sat                         | missing |
 |           | ADVANCED        | WEEKDAY_Sun                         | missing |
+|           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
+|           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |
 |           | SERVICES        | HELP_ENABLED_SPINNER                | missing |
 |           | SERVICES        | HELP_MAX_SAMPLE_RATE_SPINNER        | missing |
 | **fr-FR** | MENU            | INTEGRATIONS                        | missing |
@@ -286,6 +298,8 @@ The following (sub)keys are missing:
 |           | NETWORK         | HELP_SECURITY                       | missing |
 |           | NETWORK         | HELP_SCAN                           | missing |
 |           | NETWORK         | NOT_SET                             | missing |
+|           | DISPLAY         | INTRO_TEXT                          | missing |
+|           | DISPLAY         | HELP_ROON_DEFAULT_ZONE              | missing |
 |           | DISPLAY         | SOURCE                              | missing |
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | DISPLAY         | SOURCE_AUTO                         | missing |
@@ -310,6 +324,8 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEEKDAY_Sat                         | missing |
 |           | ADVANCED        | WEEKDAY_Sun                         | missing |
 |           | ADVANCED        | WEB_PASSWORD_PLACEHOLDER            | missing |
+|           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
+|           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |
 |           | ADVANCED        | WEB_AUTH_INFO                       | missing |
 |           | ADVANCED        | FEEDBACK_TITLE                      | missing |
 |           | ADVANCED        | FEEDBACK_SENDING                    | missing |
@@ -360,6 +376,8 @@ The following (sub)keys are missing:
 |           | INTEGRATIONS    | (whole section)                     | missing |
 | **hu-HU** | GENERAL         | SHOW_PASSWORD                       | missing |
 |           | GENERAL         | HIDE_PASSWORD                       | missing |
+|           | DISPLAY         | INTRO_TEXT                          | missing |
+|           | DISPLAY         | HELP_ROON_DEFAULT_ZONE              | missing |
 |           | DISPLAY         | SOURCE                              | missing |
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | DISPLAY         | SOURCE_AUTO                         | missing |
@@ -382,6 +400,8 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEEKDAY_Fri                         | missing |
 |           | ADVANCED        | WEEKDAY_Sat                         | missing |
 |           | ADVANCED        | WEEKDAY_Sun                         | missing |
+|           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
+|           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |
 |           | SERVICES        | HELP_ENABLED_SPINNER                | missing |
 |           | SERVICES        | HELP_MAX_SAMPLE_RATE_SPINNER        | missing |
 | **it-IT** | MENU            | INTEGRATIONS                        | missing |
@@ -417,6 +437,8 @@ The following (sub)keys are missing:
 |           | NETWORK         | HELP_SECURITY                       | missing |
 |           | NETWORK         | HELP_SCAN                           | missing |
 |           | NETWORK         | NOT_SET                             | missing |
+|           | DISPLAY         | INTRO_TEXT                          | missing |
+|           | DISPLAY         | HELP_ROON_DEFAULT_ZONE              | missing |
 |           | DISPLAY         | SOURCE                              | missing |
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | DISPLAY         | SOURCE_AUTO                         | missing |
@@ -441,6 +463,8 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEEKDAY_Sat                         | missing |
 |           | ADVANCED        | WEEKDAY_Sun                         | missing |
 |           | ADVANCED        | WEB_PASSWORD_PLACEHOLDER            | missing |
+|           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
+|           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |
 |           | ADVANCED        | WEB_AUTH_INFO                       | missing |
 |           | ADVANCED        | FEEDBACK_TITLE                      | missing |
 |           | ADVANCED        | FEEDBACK_SENDING                    | missing |
@@ -615,6 +639,8 @@ The following (sub)keys are missing:
 |           | NETWORK         | HELP_SECURITY                       | missing |
 |           | NETWORK         | HELP_SCAN                           | missing |
 |           | NETWORK         | NOT_SET                             | missing |
+|           | DISPLAY         | INTRO_TEXT                          | missing |
+|           | DISPLAY         | HELP_ROON_DEFAULT_ZONE              | missing |
 |           | DISPLAY         | SOURCE                              | missing |
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | DISPLAY         | SOURCE_AUTO                         | missing |
@@ -639,6 +665,8 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEEKDAY_Sat                         | missing |
 |           | ADVANCED        | WEEKDAY_Sun                         | missing |
 |           | ADVANCED        | WEB_PASSWORD_PLACEHOLDER            | missing |
+|           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
+|           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |
 |           | ADVANCED        | WEB_AUTH_INFO                       | missing |
 |           | ADVANCED        | FEEDBACK_TITLE                      | missing |
 |           | ADVANCED        | FEEDBACK_SENDING                    | missing |
@@ -684,7 +712,11 @@ The following (sub)keys are missing:
 |           | LOGOUT          | (whole section)                     | missing |
 |           | SERVICES        | (whole section)                     | missing |
 |           | INTEGRATIONS    | (whole section)                     | missing |
-| **pl-PL** | REMOTE          | NO_SOURCE_CONTROL                   | missing |
+| **pl-PL** | DISPLAY         | INTRO_TEXT                          | missing |
+|           | DISPLAY         | HELP_ROON_DEFAULT_ZONE              | missing |
+|           | DISPLAY         | HELP_SOURCE                         | missing |
+|           | REMOTE          | HELP_CONTROLS                       | missing |
+|           | REMOTE          | NO_SOURCE_CONTROL                   | missing |
 |           | ADVANCED        | REBOOT_WEEKDAY                      | missing |
 |           | ADVANCED        | HELP_REBOOT_WEEKDAY                 | missing |
 |           | ADVANCED        | REBOOT_MONTHDAY                     | missing |
@@ -697,3 +729,5 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEEKDAY_Fri                         | missing |
 |           | ADVANCED        | WEEKDAY_Sat                         | missing |
 |           | ADVANCED        | WEEKDAY_Sun                         | missing |
+|           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
+|           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |

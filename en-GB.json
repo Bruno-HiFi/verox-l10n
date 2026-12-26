@@ -99,13 +99,11 @@
         "NOT_SET": "Not Set"
     },
     "DISPLAY": {
-        "INTRO_TEXT": "This section contains the settings for the Raspberry Pi Touchscreen.",
         "ORIENTATION": "Orientation",
         "HELP_ORIENTATION": "Use this option to correct the touchscreen orientation if it is currently upside down.",
         "ORIENTATION_NORMAL": "Normal",
         "ORIENTATION_FLIPPED": "Flipped",
         "ROON_DEFAULT_ZONE": "Default Roon Zone",
-        "HELP_ROON_DEFAULT_ZONE": "Which Roon Zone should the display show, by default. Make sure you type it *exactly* as known in Roon. You can change the zone also directly from the screen.",
         "SCROLL_TITLES": "Scroll Long Titles",
         "HELP_SCROLL_TITLES": "Select to enable scrolling for long titles.",
         "HIDE_OPTIONS": "Hide Options Buttons",
@@ -154,8 +152,6 @@
         "WOL_MACADDR_PLACEHOLDER": "Provide a valid MAC address, e.g. dc:a6:32:ae:8e:7f",
         "ALARM_CLOCK": "Alarm Clock",
         "HELP_ALARM_CLOCK": "TheAppgineer's Alarm Clock Extension makes it possible to set an alarm for a Roon zone.",
-        "TOUCHSCREEN_TYPE": "Touchscreen Type",
-        "HELP_TOUCHSCREEN_TYPE": "Which type of touchscreen is connected.",
         "BUTTON_SHUTDOWN": "Shutdown",
         "BUTTON_REBOOT": "Reboot",
         "BUTTON_ROONBRIDGE": "Reinstall Roon Bridge",

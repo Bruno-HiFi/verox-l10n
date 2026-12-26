@@ -99,13 +99,11 @@
         "NOT_SET": "Nincs beállítva"
     },
     "DISPLAY": {
-        "INTRO_TEXT": "Ez a rész a Raspberry Pi érintőképernyő beállításait tartalmazza.",
         "ORIENTATION": "Tájolás",
         "HELP_ORIENTATION": "Ezzel az opcióval korrigálhatja az érintőképernyő tájolását, ha az jelenleg fejjel lefelé jelenik meg.",
         "ORIENTATION_NORMAL": "Normál",
         "ORIENTATION_FLIPPED": "Megfordított",
         "ROON_DEFAULT_ZONE": "Alapértelmezett Roon-zóna",
-        "HELP_ROON_DEFAULT_ZONE": "Válassza ki, melyik Roon-zónát jelenítse meg alapértelmezetten a kijelző. A nevet *pontosan* úgy adja meg, ahogyan a Roonban szerepel. A zóna közvetlenül a kijelzőről is módosítható.",
         "SCROLL_TITLES": "Hosszú címek görgetése",
         "HELP_SCROLL_TITLES": "Engedélyezi a hosszú címek görgetését.",
         "HIDE_OPTIONS": "Opciógombok elrejtése",
@@ -154,8 +152,6 @@
         "WOL_MACADDR_PLACEHOLDER": "Adjon meg egy érvényes MAC-címet, pl. dc:a6:32:ae:8e:7f",
         "ALARM_CLOCK": "Ébresztőóra",
         "HELP_ALARM_CLOCK": "A TheAppgineer Alarm Clock Extension bővítményével ébresztés állítható be egy Roon-zónához.",
-        "TOUCHSCREEN_TYPE": "Érintőképernyő típusa",
-        "HELP_TOUCHSCREEN_TYPE": "A csatlakoztatott érintőképernyő típusa.",
         "BUTTON_SHUTDOWN": "Leállítás",
         "BUTTON_REBOOT": "Újraindítás",
         "BUTTON_ROONBRIDGE": "Roon Bridge újratelepítése",
